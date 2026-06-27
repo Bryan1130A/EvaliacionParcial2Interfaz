@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Eventos Tecnológicos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Sistema de Gestión de Eventos Tecnológicos</h1>
+
+    <p>Consumo de API REST con Spring Boot</p>
+
+</header>
+
+<main>
+
+<section class="contenedor">
+
+    <h2>Gestión de Ponentes</h2>
+
+    <div class="formulario">
+
+        <input type="hidden" id="idPonente">
+
+        <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre del ponente">
+
+        <input
+                type="text"
+                id="especialidad"
+                placeholder="Especialidad">
+
+        <input
+                type="email"
+                id="email"
+                placeholder="Correo electrónico">
+
+        <input
+                type="number"
+                id="aniosExperiencia"
+                placeholder="Años de experiencia">
+
+        <button onclick="guardarPonente()">
+            Guardar Ponente
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Especialidad</th>
+            <th>Correo</th>
+            <th>Experiencia</th>
+            <th>Acciones</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="tablaPonentes">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<hr>
+
+<section class="contenedor">
+
+    <h2>Gestión de Eventos</h2>
+
+    <div class="formulario">
+
+        <input type="hidden" id="idEvento">
+
+        <input
+                type="text"
+                id="nombreEvento"
+                placeholder="Nombre del evento">
+
+        <input
+                type="text"
+                id="tipo"
+                placeholder="Tipo">
+
+        <input
+                type="date"
+                id="fecha">
+
+        <input
+                type="number"
+                id="capacidad"
+                placeholder="Capacidad">
+
+        <select id="ponente">
+
+            <option value="">Seleccione un Ponente</option>
+                        <option value="">Seleccione un Ponente</option>
+
+        </select>
+
+        <button onclick="guardarEvento()">
+            Guardar Evento
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Tipo</th>
+            <th>Fecha</th>
+            <th>Capacidad</th>
+            <th>Ponente</th>
+            <th>Acciones</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="tablaEventos">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>
+        Evaluación Final Programación III - Sistema de Gestión de Eventos Tecnológicos
+    </p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
